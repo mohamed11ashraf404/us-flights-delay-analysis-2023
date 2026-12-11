@@ -1,0 +1,5 @@
+data/Flights_2023_Raw_Filtered.csv
+*.pkl
+*.parquet
+.ipynb_checkpoints/
+__pycache__/

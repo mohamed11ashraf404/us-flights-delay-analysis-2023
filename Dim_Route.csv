@@ -1,0 +1,209 @@
+route_key,origin_code,dest_code,route,origin_city,dest_city,distance_miles
+1,ATL,BOS,ATL -> BOS,Atlanta,Boston,946.0
+2,ATL,CLT,ATL -> CLT,Atlanta,Charlotte,226.0
+3,ATL,DEN,ATL -> DEN,Atlanta,Denver,1199.0
+4,ATL,DFW,ATL -> DFW,Atlanta,Dallas/Fort Worth,731.0
+5,ATL,EWR,ATL -> EWR,Atlanta,Newark,746.0
+6,ATL,IAH,ATL -> IAH,Atlanta,Houston,689.0
+7,ATL,JFK,ATL -> JFK,Atlanta,New York,760.0
+8,ATL,LAS,ATL -> LAS,Atlanta,Las Vegas,1747.0
+9,ATL,LAX,ATL -> LAX,Atlanta,Los Angeles,1947.0
+10,ATL,MIA,ATL -> MIA,Atlanta,Miami,594.0
+11,ATL,ORD,ATL -> ORD,Atlanta,Chicago,606.0
+12,ATL,PHX,ATL -> PHX,Atlanta,Phoenix,1587.0
+13,ATL,SEA,ATL -> SEA,Atlanta,Seattle,2182.0
+14,ATL,SFO,ATL -> SFO,Atlanta,San Francisco,2139.0
+15,BOS,ATL,BOS -> ATL,Boston,Atlanta,946.0
+16,BOS,CLT,BOS -> CLT,Boston,Charlotte,728.0
+17,BOS,DEN,BOS -> DEN,Boston,Denver,1754.0
+18,BOS,DFW,BOS -> DFW,Boston,Dallas/Fort Worth,1562.0
+19,BOS,EWR,BOS -> EWR,Boston,Newark,200.0
+20,BOS,IAH,BOS -> IAH,Boston,Houston,1597.0
+21,BOS,JFK,BOS -> JFK,Boston,New York,187.0
+22,BOS,LAS,BOS -> LAS,Boston,Las Vegas,2381.0
+23,BOS,LAX,BOS -> LAX,Boston,Los Angeles,2611.0
+24,BOS,MIA,BOS -> MIA,Boston,Miami,1258.0
+25,BOS,ORD,BOS -> ORD,Boston,Chicago,867.0
+26,BOS,PHX,BOS -> PHX,Boston,Phoenix,2300.0
+27,BOS,SEA,BOS -> SEA,Boston,Seattle,2496.0
+28,BOS,SFO,BOS -> SFO,Boston,San Francisco,2704.0
+29,CLT,ATL,CLT -> ATL,Charlotte,Atlanta,226.0
+30,CLT,BOS,CLT -> BOS,Charlotte,Boston,728.0
+31,CLT,DEN,CLT -> DEN,Charlotte,Denver,1337.0
+32,CLT,DFW,CLT -> DFW,Charlotte,Dallas/Fort Worth,936.0
+33,CLT,EWR,CLT -> EWR,Charlotte,Newark,529.0
+34,CLT,IAH,CLT -> IAH,Charlotte,Houston,912.0
+35,CLT,JFK,CLT -> JFK,Charlotte,New York,541.0
+36,CLT,LAS,CLT -> LAS,Charlotte,Las Vegas,1916.0
+37,CLT,LAX,CLT -> LAX,Charlotte,Los Angeles,2125.0
+38,CLT,MIA,CLT -> MIA,Charlotte,Miami,650.0
+39,CLT,ORD,CLT -> ORD,Charlotte,Chicago,599.0
+40,CLT,PHX,CLT -> PHX,Charlotte,Phoenix,1773.0
+41,CLT,SEA,CLT -> SEA,Charlotte,Seattle,2279.0
+42,CLT,SFO,CLT -> SFO,Charlotte,San Francisco,2296.0
+43,DEN,ATL,DEN -> ATL,Denver,Atlanta,1199.0
+44,DEN,BOS,DEN -> BOS,Denver,Boston,1754.0
+45,DEN,CLT,DEN -> CLT,Denver,Charlotte,1337.0
+46,DEN,DFW,DEN -> DFW,Denver,Dallas/Fort Worth,641.0
+47,DEN,EWR,DEN -> EWR,Denver,Newark,1605.0
+48,DEN,IAH,DEN -> IAH,Denver,Houston,862.0
+49,DEN,JFK,DEN -> JFK,Denver,New York,1626.0
+50,DEN,LAS,DEN -> LAS,Denver,Las Vegas,628.0
+51,DEN,LAX,DEN -> LAX,Denver,Los Angeles,862.0
+52,DEN,MIA,DEN -> MIA,Denver,Miami,1709.0
+53,DEN,ORD,DEN -> ORD,Denver,Chicago,888.0
+54,DEN,PHX,DEN -> PHX,Denver,Phoenix,602.0
+55,DEN,SEA,DEN -> SEA,Denver,Seattle,1024.0
+56,DEN,SFO,DEN -> SFO,Denver,San Francisco,967.0
+57,DFW,ATL,DFW -> ATL,Dallas/Fort Worth,Atlanta,731.0
+58,DFW,BOS,DFW -> BOS,Dallas/Fort Worth,Boston,1562.0
+59,DFW,CLT,DFW -> CLT,Dallas/Fort Worth,Charlotte,936.0
+60,DFW,DEN,DFW -> DEN,Dallas/Fort Worth,Denver,641.0
+61,DFW,EWR,DFW -> EWR,Dallas/Fort Worth,Newark,1372.0
+62,DFW,IAH,DFW -> IAH,Dallas/Fort Worth,Houston,224.0
+63,DFW,JFK,DFW -> JFK,Dallas/Fort Worth,New York,1391.0
+64,DFW,LAS,DFW -> LAS,Dallas/Fort Worth,Las Vegas,1055.0
+65,DFW,LAX,DFW -> LAX,Dallas/Fort Worth,Los Angeles,1235.0
+66,DFW,MIA,DFW -> MIA,Dallas/Fort Worth,Miami,1121.0
+67,DFW,ORD,DFW -> ORD,Dallas/Fort Worth,Chicago,802.0
+68,DFW,PHX,DFW -> PHX,Dallas/Fort Worth,Phoenix,868.0
+69,DFW,SEA,DFW -> SEA,Dallas/Fort Worth,Seattle,1660.0
+70,DFW,SFO,DFW -> SFO,Dallas/Fort Worth,San Francisco,1464.0
+71,EWR,ATL,EWR -> ATL,Newark,Atlanta,746.0
+72,EWR,BOS,EWR -> BOS,Newark,Boston,200.0
+73,EWR,CLT,EWR -> CLT,Newark,Charlotte,529.0
+74,EWR,DEN,EWR -> DEN,Newark,Denver,1605.0
+75,EWR,DFW,EWR -> DFW,Newark,Dallas/Fort Worth,1372.0
+76,EWR,IAH,EWR -> IAH,Newark,Houston,1400.0
+77,EWR,LAS,EWR -> LAS,Newark,Las Vegas,2227.0
+78,EWR,LAX,EWR -> LAX,Newark,Los Angeles,2454.0
+79,EWR,MIA,EWR -> MIA,Newark,Miami,1085.0
+80,EWR,ORD,EWR -> ORD,Newark,Chicago,719.0
+81,EWR,PHX,EWR -> PHX,Newark,Phoenix,2133.0
+82,EWR,SEA,EWR -> SEA,Newark,Seattle,2402.0
+83,EWR,SFO,EWR -> SFO,Newark,San Francisco,2565.0
+84,IAH,ATL,IAH -> ATL,Houston,Atlanta,689.0
+85,IAH,BOS,IAH -> BOS,Houston,Boston,1597.0
+86,IAH,CLT,IAH -> CLT,Houston,Charlotte,912.0
+87,IAH,DEN,IAH -> DEN,Houston,Denver,862.0
+88,IAH,DFW,IAH -> DFW,Houston,Dallas/Fort Worth,224.0
+89,IAH,EWR,IAH -> EWR,Houston,Newark,1400.0
+90,IAH,JFK,IAH -> JFK,Houston,New York,1417.0
+91,IAH,LAS,IAH -> LAS,Houston,Las Vegas,1222.0
+92,IAH,LAX,IAH -> LAX,Houston,Los Angeles,1379.0
+93,IAH,MIA,IAH -> MIA,Houston,Miami,964.0
+94,IAH,ORD,IAH -> ORD,Houston,Chicago,925.0
+95,IAH,PHX,IAH -> PHX,Houston,Phoenix,1009.0
+96,IAH,SEA,IAH -> SEA,Houston,Seattle,1874.0
+97,IAH,SFO,IAH -> SFO,Houston,San Francisco,1635.0
+98,JFK,ATL,JFK -> ATL,New York,Atlanta,760.0
+99,JFK,BOS,JFK -> BOS,New York,Boston,187.0
+100,JFK,CLT,JFK -> CLT,New York,Charlotte,541.0
+101,JFK,DEN,JFK -> DEN,New York,Denver,1626.0
+102,JFK,DFW,JFK -> DFW,New York,Dallas/Fort Worth,1391.0
+103,JFK,IAH,JFK -> IAH,New York,Houston,1417.0
+104,JFK,LAS,JFK -> LAS,New York,Las Vegas,2248.0
+105,JFK,LAX,JFK -> LAX,New York,Los Angeles,2475.0
+106,JFK,MIA,JFK -> MIA,New York,Miami,1089.0
+107,JFK,ORD,JFK -> ORD,New York,Chicago,740.0
+108,JFK,PHX,JFK -> PHX,New York,Phoenix,2153.0
+109,JFK,SEA,JFK -> SEA,New York,Seattle,2422.0
+110,JFK,SFO,JFK -> SFO,New York,San Francisco,2586.0
+111,LAS,ATL,LAS -> ATL,Las Vegas,Atlanta,1747.0
+112,LAS,BOS,LAS -> BOS,Las Vegas,Boston,2381.0
+113,LAS,CLT,LAS -> CLT,Las Vegas,Charlotte,1916.0
+114,LAS,DEN,LAS -> DEN,Las Vegas,Denver,628.0
+115,LAS,DFW,LAS -> DFW,Las Vegas,Dallas/Fort Worth,1055.0
+116,LAS,EWR,LAS -> EWR,Las Vegas,Newark,2227.0
+117,LAS,IAH,LAS -> IAH,Las Vegas,Houston,1222.0
+118,LAS,JFK,LAS -> JFK,Las Vegas,New York,2248.0
+119,LAS,LAX,LAS -> LAX,Las Vegas,Los Angeles,236.0
+120,LAS,MIA,LAS -> MIA,Las Vegas,Miami,2174.0
+121,LAS,ORD,LAS -> ORD,Las Vegas,Chicago,1514.0
+122,LAS,PHX,LAS -> PHX,Las Vegas,Phoenix,255.0
+123,LAS,SEA,LAS -> SEA,Las Vegas,Seattle,867.0
+124,LAS,SFO,LAS -> SFO,Las Vegas,San Francisco,414.0
+125,LAX,ATL,LAX -> ATL,Los Angeles,Atlanta,1947.0
+126,LAX,BOS,LAX -> BOS,Los Angeles,Boston,2611.0
+127,LAX,CLT,LAX -> CLT,Los Angeles,Charlotte,2125.0
+128,LAX,DEN,LAX -> DEN,Los Angeles,Denver,862.0
+129,LAX,DFW,LAX -> DFW,Los Angeles,Dallas/Fort Worth,1235.0
+130,LAX,EWR,LAX -> EWR,Los Angeles,Newark,2454.0
+131,LAX,IAH,LAX -> IAH,Los Angeles,Houston,1379.0
+132,LAX,JFK,LAX -> JFK,Los Angeles,New York,2475.0
+133,LAX,LAS,LAX -> LAS,Los Angeles,Las Vegas,236.0
+134,LAX,MIA,LAX -> MIA,Los Angeles,Miami,2342.0
+135,LAX,ORD,LAX -> ORD,Los Angeles,Chicago,1744.0
+136,LAX,PHX,LAX -> PHX,Los Angeles,Phoenix,370.0
+137,LAX,SEA,LAX -> SEA,Los Angeles,Seattle,954.0
+138,LAX,SFO,LAX -> SFO,Los Angeles,San Francisco,337.0
+139,MIA,ATL,MIA -> ATL,Miami,Atlanta,594.0
+140,MIA,BOS,MIA -> BOS,Miami,Boston,1258.0
+141,MIA,CLT,MIA -> CLT,Miami,Charlotte,650.0
+142,MIA,DEN,MIA -> DEN,Miami,Denver,1709.0
+143,MIA,DFW,MIA -> DFW,Miami,Dallas/Fort Worth,1121.0
+144,MIA,EWR,MIA -> EWR,Miami,Newark,1085.0
+145,MIA,IAH,MIA -> IAH,Miami,Houston,964.0
+146,MIA,JFK,MIA -> JFK,Miami,New York,1089.0
+147,MIA,LAS,MIA -> LAS,Miami,Las Vegas,2174.0
+148,MIA,LAX,MIA -> LAX,Miami,Los Angeles,2342.0
+149,MIA,ORD,MIA -> ORD,Miami,Chicago,1197.0
+150,MIA,PHX,MIA -> PHX,Miami,Phoenix,1972.0
+151,MIA,SEA,MIA -> SEA,Miami,Seattle,2724.0
+152,MIA,SFO,MIA -> SFO,Miami,San Francisco,2585.0
+153,ORD,ATL,ORD -> ATL,Chicago,Atlanta,606.0
+154,ORD,BOS,ORD -> BOS,Chicago,Boston,867.0
+155,ORD,CLT,ORD -> CLT,Chicago,Charlotte,599.0
+156,ORD,DEN,ORD -> DEN,Chicago,Denver,888.0
+157,ORD,DFW,ORD -> DFW,Chicago,Dallas/Fort Worth,802.0
+158,ORD,EWR,ORD -> EWR,Chicago,Newark,719.0
+159,ORD,IAH,ORD -> IAH,Chicago,Houston,925.0
+160,ORD,JFK,ORD -> JFK,Chicago,New York,740.0
+161,ORD,LAS,ORD -> LAS,Chicago,Las Vegas,1514.0
+162,ORD,LAX,ORD -> LAX,Chicago,Los Angeles,1744.0
+163,ORD,MIA,ORD -> MIA,Chicago,Miami,1197.0
+164,ORD,PHX,ORD -> PHX,Chicago,Phoenix,1440.0
+165,ORD,SEA,ORD -> SEA,Chicago,Seattle,1721.0
+166,ORD,SFO,ORD -> SFO,Chicago,San Francisco,1846.0
+167,PHX,ATL,PHX -> ATL,Phoenix,Atlanta,1587.0
+168,PHX,BOS,PHX -> BOS,Phoenix,Boston,2300.0
+169,PHX,CLT,PHX -> CLT,Phoenix,Charlotte,1773.0
+170,PHX,DEN,PHX -> DEN,Phoenix,Denver,602.0
+171,PHX,DFW,PHX -> DFW,Phoenix,Dallas/Fort Worth,868.0
+172,PHX,EWR,PHX -> EWR,Phoenix,Newark,2133.0
+173,PHX,IAH,PHX -> IAH,Phoenix,Houston,1009.0
+174,PHX,JFK,PHX -> JFK,Phoenix,New York,2153.0
+175,PHX,LAS,PHX -> LAS,Phoenix,Las Vegas,255.0
+176,PHX,LAX,PHX -> LAX,Phoenix,Los Angeles,370.0
+177,PHX,MIA,PHX -> MIA,Phoenix,Miami,1972.0
+178,PHX,ORD,PHX -> ORD,Phoenix,Chicago,1440.0
+179,PHX,SEA,PHX -> SEA,Phoenix,Seattle,1107.0
+180,PHX,SFO,PHX -> SFO,Phoenix,San Francisco,651.0
+181,SEA,ATL,SEA -> ATL,Seattle,Atlanta,2182.0
+182,SEA,BOS,SEA -> BOS,Seattle,Boston,2496.0
+183,SEA,CLT,SEA -> CLT,Seattle,Charlotte,2279.0
+184,SEA,DEN,SEA -> DEN,Seattle,Denver,1024.0
+185,SEA,DFW,SEA -> DFW,Seattle,Dallas/Fort Worth,1660.0
+186,SEA,EWR,SEA -> EWR,Seattle,Newark,2402.0
+187,SEA,IAH,SEA -> IAH,Seattle,Houston,1874.0
+188,SEA,JFK,SEA -> JFK,Seattle,New York,2422.0
+189,SEA,LAS,SEA -> LAS,Seattle,Las Vegas,867.0
+190,SEA,LAX,SEA -> LAX,Seattle,Los Angeles,954.0
+191,SEA,MIA,SEA -> MIA,Seattle,Miami,2724.0
+192,SEA,ORD,SEA -> ORD,Seattle,Chicago,1721.0
+193,SEA,PHX,SEA -> PHX,Seattle,Phoenix,1107.0
+194,SEA,SFO,SEA -> SFO,Seattle,San Francisco,679.0
+195,SFO,ATL,SFO -> ATL,San Francisco,Atlanta,2139.0
+196,SFO,BOS,SFO -> BOS,San Francisco,Boston,2704.0
+197,SFO,CLT,SFO -> CLT,San Francisco,Charlotte,2296.0
+198,SFO,DEN,SFO -> DEN,San Francisco,Denver,967.0
+199,SFO,DFW,SFO -> DFW,San Francisco,Dallas/Fort Worth,1464.0
+200,SFO,EWR,SFO -> EWR,San Francisco,Newark,2565.0
+201,SFO,IAH,SFO -> IAH,San Francisco,Houston,1635.0
+202,SFO,JFK,SFO -> JFK,San Francisco,New York,2586.0
+203,SFO,LAS,SFO -> LAS,San Francisco,Las Vegas,414.0
+204,SFO,LAX,SFO -> LAX,San Francisco,Los Angeles,337.0
+205,SFO,MIA,SFO -> MIA,San Francisco,Miami,2585.0
+206,SFO,ORD,SFO -> ORD,San Francisco,Chicago,1846.0
+207,SFO,PHX,SFO -> PHX,San Francisco,Phoenix,651.0
+208,SFO,SEA,SFO -> SEA,San Francisco,Seattle,679.0

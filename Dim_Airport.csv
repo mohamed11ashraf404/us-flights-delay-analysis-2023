@@ -1,0 +1,16 @@
+airport_key,airport_code,city,state
+1,ATL,Atlanta,GA
+2,BOS,Boston,MA
+3,CLT,Charlotte,NC
+4,DEN,Denver,CO
+5,DFW,Dallas/Fort Worth,TX
+6,EWR,Newark,NJ
+7,IAH,Houston,TX
+8,JFK,New York,NY
+9,LAS,Las Vegas,NV
+10,LAX,Los Angeles,CA
+11,MIA,Miami,FL
+12,ORD,Chicago,IL
+13,PHX,Phoenix,AZ
+14,SEA,Seattle,WA
+15,SFO,San Francisco,CA
